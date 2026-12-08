@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @RamDorak
-- 👀 I’m interested in Data Science & Analytics, Computer Networks and Cybersecurity.
+- 👀 I work as a Quant Developer. Interested in anything related to software engineering.
 - 💪 Skills: Data Structures and Algorithms, SQL, Computer Networks, Operating Systems.
 - 🤓 Leetcode Profile: https://leetcode.com/u/RamDorak/
 - 📫 How to reach me https://www.linkedin.com/in/ram-dorak-4281a2263
